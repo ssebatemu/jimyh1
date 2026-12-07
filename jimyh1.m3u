@@ -220,6 +220,63 @@ https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
 
 
 
+#EXTINF:0,GOLDEN PREMIER
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/60240
+#EXTINF:0,GOLDEN PREMIER 2
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/60241
+#EXTINF:0,HBO 2 HD
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3389
+#EXTINF:0,HBO Family HD
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3391
+#EXTINF:0,HBO HD
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3392
+#EXTINF:0,HBO Mundi
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108713
+#EXTINF:0,HBO Plus
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3570
+#EXTINF:0,HBO POP
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3393
+#EXTINF:0,HBO POP HD
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3569
+#EXTINF:0,HBO Signature
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3571
+#EXTINF:0,Multicinema
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3574
+#EXTINF:0,Space HD
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3407
+#EXTINF:0,STAR CHANNEL
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/10010
+#EXTINF:0,TNT
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3411
+#EXTINF:0,TNT Novelas HD
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3412
+#EXTINF:0,TNT Series
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3413
+#EXTINF:0,Universal
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3415
+#EXTINF:0,UNIVERSAL CHANNEL HD
+#EXTGRP:CINE Y SERIES
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/3414
+
+
+
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png", HBO.mx
 #KODIPROP:inputstream=inputstream.adaptive
