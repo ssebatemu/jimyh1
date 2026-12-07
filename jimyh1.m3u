@@ -433,6 +433,16 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_en
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 
 
+#EXTINF:0 type="favorites" channelId="-1" group="Movies" logo="https://gia.tv/streams/pptv/209163.png", Maxcine 2 (720p)
+https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="Movies" logo="https://gia.tv/streams/pptv/208138.png", Maxcine (720p)
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="Movies" logo="https://gia.tv/streams/pptv/208730.png", Maxcine Comedy (720p)
+https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+#EXTINF:0 type="favorites" channelId="-1" group="Movies" logo="https://gia.tv/streams/pptv/208817.png", Maxcine Family (720p)
+https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
+
+
 
 
 
