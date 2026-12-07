@@ -14,7 +14,7 @@ https://g4.vxral-slo.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-200
 https://cdn-zapster-ros.trapemn.tv:1936/Zapster/Canal9.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="232408" tvg-name="Telefe.ar" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/telefe_argentina-mediano.png", Telefe.ar
-http://45.188.229.33:8000/play/a1cl/index.m3u8
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108795.ts
 
 #EXTINF:-1 tvg-id="232332" tvg-name="El Trece.ar" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/13_de_argentina-mediano.png", El Trece.ar
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8|referer=https://www.eltrecetv.com.ar/
@@ -1268,6 +1268,548 @@ http://mundo2.pro/live/iker12/iker12/317112.ts
 http://mundo2.pro/live/iker12/iker12/93104.ts
 
 
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://1000marcas.net/wp-content/uploads/2021/04/AE-logo.jpg",A&E
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3420.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://1000marcas.net/wp-content/uploads/2021/04/AE-logo.jpg",A&E HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3375.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://play-lh.googleusercontent.com/TWQgJ9V0vOtKFxXvV0XElYV8WLher-1L0XnbHg0ZkDAJUt4Of63K7FLp5JE-rl1hOw",A24
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108605.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://play-lh.googleusercontent.com/cSHI0b1QMxngwI_AkB7jlgFRqy7TF5mNBnJJn2qIqsnqGwu6DdGKRBg7WYpJNsiPPXpyD2Z4_3VyURv0kpUGEms",Adult Swim
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3378.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://auratv.net/auratv/logosMgo/adultswim.png",Adult Swin
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288900.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlvYo9Pj4Pc-6DMeKLJAgQ8KTwzZU8CF3iSg&s",AMANTE TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284585.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://play-lh.googleusercontent.com/g7K2KCxcNoOV4bgerqP5yDmRpBImqMGcV99Zvd9vYOQ-v6zDj9f_gyU0EaE5OM2yBrU",AMC HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3376.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfb2rBxmR0KPvk3EPdbwJPKHUfn20Cw3fOKQ&s",America TV HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3426.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Animal_Planet_HD.svg/960px-Animal_Planet_HD.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20140429091647",Animal Planet HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3338.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReicQgWwEwilsL3bJ74egxUOsJ8-HRS9RJHA&s",Antena 3
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3427.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCHjMKAEj_i7FLGujWJGyRIphu8NCCZUuDRg&s",Antena 7- RD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3428.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdU5zYnE-3ygnrbhqFIIFq2eZZcr9G6TvByw&s",Atres Series
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3429.ts
+#EXTINF:-1 group-title="PERÚ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0e/ATV_logo_2020.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",ATV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3422.ts
+#EXTINF:-1 group-title="PERÚ" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/39946959272.jpg",ATV+
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/152312.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaTI21eh4KjbT-tNTSZ8QYFEaqkMytxM-OFg&s",Austral TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284563.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4c/Axn_hd.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",AXN HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3377.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://masmediatv.es/images/2020/canales-azcorazon.png",Azcorazon
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3430.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/Az_Mundo_2018-2019.png/revision/latest?cb=20191211171850&path-prefix=es",Azmundo
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3431.ts
+#EXTINF:-1 group-title="MEXICO" tvg-logo="https://auratv.net/auratv/logosMgo/aztecauno.png",AZTECA UNO
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160124.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2VlAS12mj5Mo6ZhM-pF0C9d_2fZUtZmxfoA&s",Baby First
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3434.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfh3iTzE_Rg_oYtuiboPw5pTwdUHQ0pYLx7xAAdFaPRQ&s=10",Baby TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/10011.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://auratv.net/auratv/logosMgo/babytv.png",BABY TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288577.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://yt3.googleusercontent.com/v4JamQ9B-PUiJHjmZQs9UwTaoLQW8vijJMMpV5QvA2wHQ6iwWM8Q1s6O4jgTl0dtDigVWAi7SA=s900-c-k-c0x00ffffff-no-rj",BBC News
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3432.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/30959647114.jpg",BESIBOL LATINO
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160125.ts
+#EXTINF:-1 group-title="RELIGIÓN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/63/BethelTV1998.png/revision/latest?cb=20210326224941&path-prefix=es",BETHEL TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108814.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_de_Canal_13_HD_%282010-2018%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Canal 13 HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3461.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiMuHcaZJfw5YJs3_7ioE9LpLSQnPBGGyJPA&s",Canal 2 - ESA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3465.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBn2CA8wrh_jQ8tSK6Em3l6qbk87JAGfp7hA&s",Canal 2 - NIC
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3466.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0WGd7YG0jED9B19zNWvOJ_itne8rn-P2lGw&s",CANAL 8
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/152317.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://images.seeklogo.com/logo-png/40/2/canal-de-panama-logo-png_seeklogo-409683.png",Canal a Pan
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108614.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mhWI95Ymyqyg1FauU8rwtUC8lZIb3vkAhFwhA71hfwRlw=s160-c-k-c0x00ffffff-no-rj",Canal de la ciudad
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108615.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://canaltro.com/wp-content/uploads/2024/06/logo-TRO.png",CANAL TRO
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108810.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://auratv.net/auratv/logosMgo/canaluno.png",CANAL UNO
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285617.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caracol_Televisi%C3%B3n_logo.svg/960px-Caracol_Televisi%C3%B3n_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Caracol
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3477.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://play-lh.googleusercontent.com/O3SK7F6PpB_nSQDsO5-O9OOdd-MywuTbKNAiawO5pDMtcI8S7iOK5qNPeCtdTgLurmo",CARACOL
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285320.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9OGcJoLglvFUy9cO_-Jg3mebkIaaEv39ARQ&s",Cartoon Network HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3478.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://auratv.net/auratv/logosMgo/cartoonnetwork.png",Cartoon Network HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/117800.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe15L2mucDr-jaBFTWdAQ95WrR59zpprZLzw&s",Cartoonito
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3479.ts
+#EXTINF:-1 group-title="MEXICO" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/71617521459.jpg",CB TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160127.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcMkA62qU-xIAOIzFb7Me6QEnYia5fSYNA4A&s",CDN37 - RD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3439.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/Cine_Latino_logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Cine Latino
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3381.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQga_qcTr3vn4F86D03QHrSCRwrNH6GMm54uw&s",Cine.Ar
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108616.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ZY2IW62veudwW8LydyZmMWbd8FGLMuP9Cw&s",Cinecanal HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3480.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/Cinemax_%28Yellow%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",CineMax
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3382.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/Citytv2025.png",City TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108808.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/liga-mx/images/3/32/ClaroSportsLogo.png/revision/latest?cb=20151222200513&path-prefix=es",Claro sports 1
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/7648.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/liga-mx/images/3/32/ClaroSportsLogo.png/revision/latest?cb=20151222200513&path-prefix=es",Claro Sports 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/7673.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/cnnchile.png",CNN CHILE
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/109127.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsO_4eOpAuCsVB2y_W6VhBy1D5DAkWpp6NOcQeB-IUN4zfIgpiJty5g2s&s=10",CNN en español ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108606.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/CNN_International_logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",CNN Internacional
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3447.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7HW_0LYHisRw9zB7agdlhuQBbtz_yhZbTgA&s",CNNE
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3449.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/Comedy_Central_2018.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",COMEDY CENTRAL
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/10009.ts
+#EXTINF:-1 group-title="RELIGIÓN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/94/Cristovisi%C3%B3n_2016.png/revision/latest?cb=20210503213723&path-prefix=es",Cristovision
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60215.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://static.wixstatic.com/media/4a1650_fd1afa1265a246888f2370d2f617a494~mv2.png/v1/fill/w_274,h_361,al_c,lg_1,q_85/4a1650_fd1afa1265a246888f2370d2f617a494~mv2.png",Crónica
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108820.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1twx1j8a3gge219010n6o2qlgx_image-header_pRow_1720521671000&quality=70",DAZN 3
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285791.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/daznlaliga.png",DAZN LA LIGA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285792.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k8mG7jVjVYzRS3i5sRZGOATk06Zl1R6rbWvWIqRCMpmA=s900-c-k-c0x00ffffff-no-rj",De pelicula
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108811.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/79777865925.jpg",DeporTV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108831.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://digitaltv.prensariozone.com/wp-content/uploads/2021/09/Logo-DHE.png",DHE HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3383.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://yt3.googleusercontent.com/dkGiIk9kz-PP1FOovt9OcCBGsR3DoYR2B6EYb2Sz83AJhRTPuiXeDdgr1101d-MveZ_HcHXd7g=s900-c-k-c0x00ffffff-no-rj",DIBLU TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284640.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAMW9u75tcOia_WC0R7-0S3wKB2c8tp6GALg&s",DISCOVERY CHANNEL HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/423202.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Discovery_Home_%26_Health_logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Discovery H&H HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3340.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://static.wikia.nocookie.net/discovery-kids/images/4/4b/Discovery_kids_hd_logo.png/revision/latest?cb=20221209230406&path-prefix=es",Discovery Kids HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3487.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/29/Discovery_Science_2017_Logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Discovery Science
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3342.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://logoeps.com/wp-content/uploads/2013/08/discovery-hd-theater-vector-logo.png",Discovery Theater HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3343.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Discovery_Turbo_logo.svg/1280px-Discovery_Turbo_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Discovery Turbo
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3344.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/World_Discovery_HD_logo.svg/1280px-World_Discovery_HD_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Discovery World HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3345.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Disney
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3488.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://cdn.worldvectorlogo.com/logos/disney-junior.svg",Disney Junior
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3490.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://static.wikia.nocookie.net/youtubepedia/images/9/98/Distrito_Comedia.jpg/revision/latest?cb=20211122040915&path-prefix=es",DISTRITO COMEDIA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/85971.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://yt3.googleusercontent.com/TMzi1CE7Cg1HUYJbbYfGSgAVKzYrEPztlDflq6x170GGq53c1Yxv_JAs10QjdHeQ6fiW99hSHg=s900-c-k-c0x00ffffff-no-rj",DSPORTS
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/454161.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/DirecTVSports2018.png/revision/latest?cb=20180301233804",DSPORTS
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3483.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTM5X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1748761710537",DSPORTS +
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3485.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTI4X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1784444896993",DSPORTS 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3484.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBvHW_urLXOkFCwWuqzIdY6fXWhbDJbxHVnNEeKscPgA&s",E! HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3492.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://elcomercio.pe/resizer/GAGILVqrLyoRzVzAc97KaX_B-E8=/980x528/smart/filters:format(jpeg):quality(75)/cloudfront-us-east-1.images.arcpublishing.com/elcomercio/NAHGNGJ4RNHHTAFFQJX3NXGIPM.jpg",ECDF 1-TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/168822.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://yt3.googleusercontent.com/UwRcQP6T7jcoBYXgKpOnuKTsUrSK1J6JMrXE7ZASGuShWmI5conHxDaMU77IvcfXCJK-otsu=s900-c-k-c0x00ffffff-no-rj",ECDF SD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/286726.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://play-lh.googleusercontent.com/kGVmMIVMAh2jc3lA0NVsQ3yMiHXKsVJQp6bNwpQNXW3KsoUaWNDJR8_p43Tje9xkTA",Ecoteltv
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284556.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/42/EctvLogo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Ecuador TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3331.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Ecuavisa_Logo_2019.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Ecuavisa
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/432291.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://auratv.net/auratv/logosMgo/encuentro.png",Ecuentro
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108821.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://amcla.s3.amazonaws.com/channel_logo/light/tlusfzwag1_amcnila-2023-04-egrebrand-update-cz-logo-pag-int.webp",El Gourmet
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/7609.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/67388011763.jpg",El nueve
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160131.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/ElSolNetwortTv.png",El Sol Networt Tv
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284572.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Eltrece_Internacional_2017.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",el trece
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108799.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Eltrece_Internacional_2017.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",el trece internacional
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108800.ts
+#EXTINF:-1 group-title="RELIGIÓN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fc/TBNEnlace2008.png/revision/latest?cb=20210330233715&path-prefix=es",Enlace
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3497.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn2.png",ESPN 2 ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160132.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn2.png",ESPN 2 Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3708.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn2.png",ESPN 2 Sur
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/7868.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn3.png",ESPN 3 ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160133.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn3.png",ESPN 3 HD COLOMBIA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284602.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn3.png",ESPN 3 Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/7917.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn4.png",ESPN 4 ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160134.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn4.png",ESPN 4 HD Sur
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3711.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn4.png",ESPN 4 Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8034.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn5.png",ESPN 5 HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3712.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn5.png",ESPN 5 HD NORTE
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285858.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn6.png",ESPN 6 HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/286258.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn6.png",ESPN 6 Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8035.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn7.png",ESPN 7 CHD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/112610.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn7.png",ESPN 7 HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3366.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn.png",ESPN Arg
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108631.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn.png",ESPN CO
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/286727.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn.png",ESPN HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284603.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn.png",ESPN Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3357.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/ESPN_Premium_%28white_and_red%29_2022.png/revision/latest/scale-to-width-down/250?cb=20220501173308&path-prefix=es",ESPN Premium
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3368.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6b/ESPN_Premium_%28white_and_red%29_2022.png/revision/latest/scale-to-width-down/250?cb=20220501173308&path-prefix=es",ESPN PREMIUM ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160136.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/espn.png",ESPN Sur HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3713.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://eurochannel.com/images/Logo_Eurochannel-Blue.png",EURO Channel
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3493.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwdDYd--O1rVsJOFN2yl6OJFAKkpLu4HIrVPbQ1xrjBQ&s=10",Europa Europa
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3385.ts
+#EXTINF:-1 group-title="RELIGIÓN" tvg-logo="https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw",EWTN
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3496.ts
+#EXTINF:-1 group-title="MEXICO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/da/EXATV2009.jpg/revision/latest?cb=20230304224929&path-prefix=es",Exa TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3500.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/logo-timeline/images/6/63/FILM%26ARTS.svg/revision/latest/scale-to-width-down/1200?cb=20231023134556",Film&Arts
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3386.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb4ot4KpKrpdBucF-Zf0cE7tTtcf2v3qk_7Q&s",FM Mundo
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284573.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxCtr6mfWvj0Ui8mbgGPOuSTbuCW4KpTVXQg&s",FOX CR
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288862.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://img.asmedia.epimg.net/resizer/v2/HDFAZLSP7FH7XJK2XFRO56O22U.jpeg?auth=5d7e53f23444b4e49deaaadc032a5470401ba4ca10214e4cac7006b8d1f5f9e1&width=1472&height=1104&smart=true",FOX PREMIUM
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/11426.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/1280px-FOX_Sports_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Fox Sports 1 Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108726.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/81460111686.jpg",Fox Sports 2 ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108826.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/72985377041.jpg",Fox Sports 2 HD ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108827.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/81460111686.jpg",Fox Sports 2 Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108727.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/95825592872.jpg",Fox Sports 3 ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108828.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/27645765829.jpg",Fox Sports 3 HD ARG
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108829.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/27645765829.jpg",Fox Sports 3 Norte
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108791.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/1280px-FOX_Sports_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Fox Sports Arg
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108714.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/1280px-FOX_Sports_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Fox Sports Arg HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108715.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/1280px-FOX_Sports_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Fox Sports Premium
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108790.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/foxsportusa.png",FOX SPORTS USA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288857.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8JyUalbFS4gtTBdIN0EYCFCyt7fq5mIajbWnajpJ7rQ&s=10",FX HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3502.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Gamavision
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3332.ts
+#EXTINF:-1 group-title="PERÚ" tvg-logo="https://auratv.net/auratv/logosMgo/globarperu.png",GLOBAL
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160145.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlgosxbnGB7-bVWBfvnczV931nQwMwg_hK2w&s",GOLDEN
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284605.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://i0.wp.com/www.vectorizando.com/wp-content/uploads/2021/04/golden-edgev-9ae69024.png?fit=500%2C500&ssl=1",GOLDEN EDGE
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284606.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDkVgO0_PCkHUMvZgSBg-ugGdO3ET7CVLymt3iCRdehg&s=10",GOLDEN PREMIER
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60240.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBlOfUugG-fsejMqC6YhUQGxAjl-yQxlkNb_KaZTYn5w&s=10",GOLDEN PREMIER 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60241.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Golf_Channel_logo_2025.svg/1280px-Golf_Channel_logo_2025.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",GOLF CHANNEL
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8239.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/HBO2_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",HBO 2 HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3389.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOM8Q8WzTNBNHepMy_Ph19aGtTgZbuI6nw7vBz6PsdJQ&s=10",HBO Family HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3391.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/ultimatepopculture/images/7/79/HBO_logo.png/revision/latest?cb=20220831182029",HBO HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3392.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbiV4zK5dwswuQ-M6mGz2n9B9tCln45ujndNcb8S-pDQ&s=10",HBO Mundi
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108713.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",HBO Plus
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3570.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/rarter/images/1/1b/HBO_Pop.svg/revision/latest/scale-to-width-down/211?cb=20240101073917",HBO POP
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3393.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/rarter/images/1/1b/HBO_Pop.svg/revision/latest/scale-to-width-down/211?cb=20240101073917",HBO POP HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3569.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/HBO_Signature.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",HBO Signature
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3571.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUGbj613doA_lyYhNByuF0DRhIk9yKSfzkLA&s",HBO STREME HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/287865.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/hechosecuador.png",Hechos Ecuador
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284575.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPFwSPG_-lxooUYCupG7_-e2yPX_57oBXCdg&s",HEI
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160139.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://auratv.net/auratv/logosMgo/hgtv.png",HGTV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/121721.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwQ2otxTBO4yyr1bPin4yRzMoWJMgjRJT3DA&s",History 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/7607.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://yt3.googleusercontent.com/WRT3nzkXXvD7CYXS2p_6pEZpPL9g2gJfOAFE-f0PTMawVdXJhaXvoIXpVOeb6qAlSENwfzVvMnQ=s900-c-k-c0x00ffffff-no-rj",History Chanel HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288537.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGP1TR5ihZa2ii92_pveVVrMGEC3SnXWp8tw&s",Home Garden Latino
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3349.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Htv_logo.svg/1280px-Htv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",HTV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/9072.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/1280px-InvestigationDiscoveryLogo2020.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",ID
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/11428.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://play-lh.googleusercontent.com/ChCqlI0Va46e5YQg9R3JNXUVwmuyHEMJiG9M7-TCaaKpUYM7JltPQPYfIrIt9mayihM=w600-h300-pc0xffffff-pd",IEAN JESUS TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/183060.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiu5xKIMF8xw6I5mlmnmuohgnEKBuZ4aADuA&s",IEN Jesus Ecuador
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284576.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2NTbOyuQWU6hcpR7ml72tdai8h-U8b06jnQ&s",Infinita TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284577.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-C9fE0ZnVElhv5e4Gh5x2F2HPDyZfJHppYQ&s",KANAL D DRAMA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8608.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIDy4WdYrv9NlOaGv3bE74-79kfChC1qHXFHmDqoatRB2_fsih60Q4jzg&s=10",KCH TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284561.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/81/LN%2B.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",La Nacion TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108823.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Canal_2_%28Las_Estrellas_2017%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Las estrellas
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8610.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdzy0ReLb_ovYtqDmvIP9eK-9xBJvw6nOcMw&s",Latacunga TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284562.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBpyFfS_isX5pLICeWcccj0M_qDBgPiEusvg&s",Latin America Sports
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8153.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdarGYIR9jnbWMBodx6tSOI2tiOk52nCVEok4yuGI5ug&s",Latina
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8612.ts
+#EXTINF:-1 group-title="PERÚ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg7ujFNfN9GeFg6qMHf1p8dPcGm9aTTl94SnIJjDyysw&s=10",Latina Peru
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/89768.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://yt3.googleusercontent.com/cH4kYblOErtfBb83ogYYRJQuh6LZmYSfLlsP2jdnkBt8MBIYPvIWNKbPDKPrDQxkE19DWGle1mM=s900-c-k-c0x00ffffff-no-rj",LIFETIME
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284607.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://auratv.net/auratv/logosMgo/lifetime.png",LIFETIME
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288541.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/liga1max.png",Liga1 Max Peru
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288570.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSedEwnf5bXAIKWNRUZyzGPb0DgLF5G88Pi3A&s",Loreto TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284581.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://auratv.net/auratv/logosMgo/lovenature.png",LOVE NATURE
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285719.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU4hCckuXBcKlUP8oDz3txAk8llJGoOJ7Ttg&s",Majestad TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284580.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://yt3.googleusercontent.com/LuZ6CejHBtrg3f8wXooHvi2OYenXTi1-xOIxj2cwHSh8SAqHhsEszf_9nsiRnbAgKhbKhMGJ=s900-c-k-c0x00ffffff-no-rj",MAKRODIGITAL
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/107263.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0f4OM_F4D4h-G9iPIpgzTsen7zx2kTxTm3Q&s",MEGA HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60236.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://auratv.net/auratv/logosMgo/metrotv.png",Metro
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160129.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://play-lh.googleusercontent.com/eAAbEn3I1-Eav9jkBRBC2Qh9byzrtzOjjsOsLeC09iV2jxcWAWHfZpdX2rQXUvOjziE",Metropolitano Medios TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284582.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYyNSlvacMe7R6jPnOKL5Km4z2NvMkFTWEzQ&s",MOVISTA LIGA DE CAMPEONES
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285799.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Movistar_TV_logo_2018.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Movistar TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60216.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://ca-times.brightspotcdn.com/dims4/default/ebb202b/2147483647/strip/false/crop/2385x1590+0+0/resize/1486x991!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F98%2F60%2F5efeae6049d5876d1cc683562911%2Fmtv-logo.jpg",MTV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/9127.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/93/Multicinema_2002.svg/revision/latest/scale-to-width-down/200?cb=20230812035813",Multicinema
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3574.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/tvcable/images/6/69/Multipremier_2020.png/revision/latest?cb=20220115005213&path-prefix=es",Multipremier
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3575.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/22/Nat_Geo_HD.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Nat Geo HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3351.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5caRYG8WmuAETn_BHaVcM9FP_b4Kvaqezyg&s",NBA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285798.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/62715892790.jpg",NBA TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160123.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Nick_logo_2009.svg/960px-Nick_logo_2009.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Nick
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/10012.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/NTN24_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",NTN 24 horas
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108809.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/Oromar_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",OROMAR Television
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3333.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/30158379116.jpg",Pakapaka
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108824.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Logo_Panamericana_2020.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Panamericana
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60234.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Pasiones_Tv_logo.svg/1280px-Pasiones_Tv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Pasiones
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8613.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/PuruwaTV.png",Puruwa TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284564.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/RadioCuencaEstereo.png",RadioCuenca Estereo
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284558.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmSMh9ih4E8L1TgU3B0VqoNOvfC2qUAyvkKxErOvjKOw&s=10",RAI
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/95552.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ce/Canal_RCN_logo_%282%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",RCN HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60237.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/RCN_Novelas_logo_2019.png/250px-RCN_Novelas_logo_2019.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",RCN Novelas
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8611.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmJh1Hup8sSkZm95As6B_RuXxYoD2N9bBBffggOsgMA&s=10",RT en español
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108792.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/13/Rts_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",RTS
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/1924.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d5/RTUecuador2019.png/revision/latest/scale-to-width-down/1200?cb=20210214160459&path-prefix=es",RTU
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3335.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://auratv.net/auratv/logosMgo/canalrural.png",Rural
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108825.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYmRV8OOwuNdOV2hma1g0Err8wq_tHvr4Wdg&s",Semillitas
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/10018.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://play-lh.googleusercontent.com/-wBEgEU5NbKrhptuFaucpsW0QQaIM5Hvx1urHO00nG70zHXQqeavowcUqCCvP6UvIS9Vx6XN2jsjOiD6hTuYIg",SEÑAL COLOMBIA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60220.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://play-lh.googleusercontent.com/wuaaWCRlO8isR_c-kjsKisw6KPfXQ1-GGrVwdE8q8OXeEwnwb9lqdNUJldFYYdoK9EHt",SKY SPORTS
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285795.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/skysportlaliga.png",SKY SPORTS LA LIGA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285796.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="s:1:/images/rrO0faLa3LmNXh0XshWgPTf3r01q2qfD4kW7bz1YHNgMh5AgmGsZNF3zb4Gjj_wbHHivWsG1n0Dpvt_31--lD7O9Nth6NX9B2bcQ8jZswRiJk5jkeu5m9qmkoVUxlUfP.png",SONOVISION
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/58691.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/tvcable/images/3/31/SonyChannel2023LA.png/revision/latest?cb=20231115232012&path-prefix=es",Sony HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3405.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB7ytZayTt-ZIkWcQyKGdu0rwUnoaYP3MzCQ&s",SONY MOVIES
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284611.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/032013/untitled-1_146.png?itok=NjYgUe-D",Space HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3407.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://img.utdstc.com/icon/44e/6b3/44e6b30fb3a18c464dde08b0d4b5d3ae4d05872435bcf5b6a5dcc76d428f3f01:200",STAR CHANEL +
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284610.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/Star_Channel_2020.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",STAR CHANNEL
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/10010.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8e/Stingray_Concerts_%282015-2017%29.png/revision/latest?cb=20180408151550",Stingray Cocktail Lounge
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/121809.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJIc7BpoYZOZJ4VcSBTXbtq31ZaE_SVZIkxA&s",Studio Universal HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3408.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://auratv.net/auratv/logosMgo/studioUniversal.png",STUDIO UNIVERSAL HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284612.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN0RGuBL7y6Pey2V3b9-CHfPW3fNpMrG1LBHfp9XgUMPA-Te5gpvq3v8p8&s=10",SUCRE TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284559.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/Sun_Channel_Logo_2022.webp?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Sun Channel HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3352.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/TC_logo2020.webp?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",TC MI CANAL
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/11425.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TCM
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3410.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7izaBIkY4JXD_kwQuAKYJEEUJroSFzcDSbA&s",TD+
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8178.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyw4f2MBJoZby4zFhg6NpO2tvUpayiyRndhQ&s",TD+ 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8182.ts
+#EXTINF:-1 group-title="RELIGIÓN" tvg-logo="https://auratv.net/auratv/logosMgo/televid.png",Tele Vid
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/183062.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhIL8r-Vfe3XyBCOwl5cNVmWukO9WWCPzNjJGT2rj14A&s=10",TELEAMAZONAS HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3856.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/teleamazonas.png",TELEAMAZONAS SD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288845.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Telecaf%C3%A9_logo.svg/1280px-Telecaf%C3%A9_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Telecafe
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108801.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Telefe.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",TELEFE
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108795.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/1225-294x165-FFFFFF.jpg",Teleislas
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108803.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/94767683603.jpg",TELEMEDELLIN
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/152309.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWLoG6JCAxHJEWAbCh3pWHTxTaUomPRXmctQ&s",TELEMUNDO
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/287582.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/telemundoint.png",Telemundo Internacional
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/275159.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://play-lh.googleusercontent.com/zF8urZrMb8DwBf6Y0JZZnk6lpr-0cONuaBm4Apc8LH9UKmx-vhfatrTlnZEn3ewVPyxg",TELEMUNDO USA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/287583.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Telenovelas
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8609.ts
+#EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://i.revistapym.com.co/old/2020/01/Logo_Telepacifico.png?w=400&r=1_1",Telepacifico
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/108804.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://pbs.twimg.com/profile_images/1615821736754257925/vUJdOknK_400x400.jpg",TELEPREMIER
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/438170.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnbeoQkTqBMA1NaB-Yl8fqFsjdBnNiKrAXqg&s",TELERAMA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/11427.ts
+#EXTINF:-1 group-title="VENEZUELA" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/53519403553.jpg",TELEVEN
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/152314.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bb/TVCEcuador2023.png/revision/latest/scale-to-width-down/1200?cb=20230215230242&path-prefix=es",Televicentro
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3336.ts
+#EXTINF:-1 group-title="DOCUMENTALES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3c/TLC_logo_%282023%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",TLC
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3353.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/56680307372.jpg",TN
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160130.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/esstarwars/images/2/2c/Tnt_logo.png/revision/latest?cb=20091230061033",TNT
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3411.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxyTZMT8t1J5ucujGPBtf67nfyzfJEex4Qtw&s",TNT Novelas HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3412.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/telepedia-es/images/8/86/TNT_Series.png/revision/latest/thumbnail/width/360/height/360?cb=20210831201528&path-prefix=es",TNT Series
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3413.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/tvcable/images/5/52/Logo_TNT_Sports_2021.png/revision/latest?cb=20210118175837&path-prefix=es",TNT SPORTS
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8088.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYcZpYoiEecPCpDU3NUfmGvxVJ2zJFiUQmyw&s",TNT Sports Premium
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60232.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://auratv.net/auratv/logosMgo/tooncast.png",TOONCAST
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/288578.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/tudn.png",TUDN
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285800.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/tudn.png",TUDN 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285794.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx4cVZiNggDXB3B8_hJdYR3fyNz8GCNa9-8w&s",TV AZTECA DEPORTES
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/286259.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwO4Bo2C8JOLxpr8Ji7jSnw1VkOIt4UjO1sg&s",Tv Color
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284586.ts
+#EXTINF:-1 group-title="PERÚ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnAdScELn6guBj7_WRzvEnSb-Kz1C51h-YlbDSZ0cJ5g&s",TV Peru
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60235.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://auratv.net/auratv/logosMgo/tvpublica.png",TV PUBLICA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160146.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://auratv.net/auratv/logosMgo/tvuniversalec.png",TV Universal Ecuador
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284560.ts
+#EXTINF:-1 group-title="CHILE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/TV%2B_%282018%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",TV+ HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60239.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYUMM8WyHz4q8qap38e1xTY4hFq3tvqAtAXQ&s",TVC
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/287866.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7b/TVC_Deportes_2_%282016-%29.png/revision/latest?cb=20160225011139",TVC DEPORTES 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/110900.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/liga-mx/images/2/2b/TVCDep16Logo.png/revision/latest?cb=20160715002021&path-prefix=es",TVC SPORTS
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/110899.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuypqodMfJxyf0KccEVO36IBNNsOeni_2kgQ&s",TVE
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/60224.ts
+#EXTINF:-1 group-title="INTERNACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyxPhF2SZjbipWYEc8VAxa2W_TWw_Yr6GO1Q&s",TVM25 ESA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/121811.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://auratv.net/auratv/logosMgo/tycsport.png",TyC Argentina
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160128.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://yt3.googleusercontent.com/VkAgCIDmeBeTHRQhvzF4Pfqu-JbLy2WWvcwBB_qVwhKp-I30toccvyxlGJlbFpcJscwCQ1HwAg=s900-c-k-c0x00ffffff-no-rj",TyC Sports
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/8116.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOnhE-JKPn4aHjdSI6b7nL2-PdIubWMtNGo9vSlkCMbQKAKR9JsE7MkNNE&s=10",UBE TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/438173.ts
+#EXTINF:-1 group-title="MEXICO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoVm1ROVEnM_lG11TDFVH1cZ5rK1eptrTU0g&s",UDG44
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160126.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://cdn.worldvectorlogo.com/logos/universal-studios-1.svg",Universal
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3415.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n6zSKXz-kwSRlpU3NQzgQR8pPrxOEr_imahLE6BJMVa6E=s900-c-k-c0x00ffffff-no-rj",UNIVERSAL CHANNEL HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3414.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://auratv.net/auratv/logosMgo/univision.png",Univision
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284591.ts
+#EXTINF:-1 group-title="NOVELAS Y ENTRETENIMIENTO" tvg-logo="https://variety.com/wp-content/uploads/2018/02/univision-logo.jpg?w=1000&h=563&crop=1",UNIVISION 2
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/285616.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdGBh2OGPju-oUe5rNNu9cgVGBF9Wly-R_vA&s",Unsion
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/284555.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/USA_Network_2020.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",USA
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/95549.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://yt3.googleusercontent.com/j_KSqh2YkixpYYuIGN9DVkZ5e0yuZyA55dSF5faLCcXIP26HkUumENoNJfc8Bc0KIGOLcUY_=s900-c-k-c0x00ffffff-no-rj",VIA X ESPORTS
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160140.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZJq2rSHnu9faSEmyh7p3yaRB9r42VSJ6FcNsNf59DY8B-a4-YploDM24&s=10",VITO TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/438176.ts
+#EXTINF:-1 group-title="SERIES Y PELICULAS" tvg-logo="https://static.wikia.nocookie.net/rarter/images/c/c6/Warner-azul-0.webp/revision/latest?cb=20240131024224",Warner Channel HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3416.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8e/WinSportsPlusPremium.png/revision/latest?cb=20200225220524&path-prefix=es",Win Sports+ HD
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/3374.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="http://cdn-abc.xyz:2086/images/channels_image/34190398409.jpg",WUAN+
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/160143.ts
+#EXTINF:-1 group-title="DEPORTES" tvg-logo="https://yt3.googleusercontent.com/-QNwzzVbrScidgI5aexukZLDmkEIt_mTnfCBpILo-tbe380Mmquax_f1PbkmjYDIj31AgolXww=s900-c-k-c0x00ffffff-no-rj",Zapping
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/287291.ts
+#EXTINF:-1 group-title="NACIONALES" tvg-logo="https://play-lh.googleusercontent.com/lcQ6WT1bem5_Zo-sZ21_E6JirqEd14GV0pBDh9GSQT2xx4Jttdb-cXxy3C0FN-zDkC8K",ZARACAY TV
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/195485.ts
+#EXTINF:-1 group-title="INFANTILES" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ZooMoo_logo.svg/1280px-ZooMoo_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",Zoomoo
+http://cdn-abc.xyz:2086/live/CanalesVen/NF8sq6nCEq/10017.ts
 
 
 
